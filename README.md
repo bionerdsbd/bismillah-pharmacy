@@ -1,2 +1,9 @@
-# bismillah-pharmacy
-Bismillah Pharmacy counter and admin (PWA)
+# বিসমিল্লাহ ফার্মেসি — কাউন্টার ও হিসাব
+
+কেশনপাড়, লালমাই, কুমিল্লা।
+
+- `index.html` — পুরো অ্যাপ (কাউন্টার, ওষুধের তালিকা, হিসাব, সেটিং)
+- `manifest.json`, `sw.js`, `icons/` — ফোনে অ্যাপের মতো ইনস্টল (PWA) ও অফলাইনে খোলা
+- ডাটাবেস: Supabase প্রজেক্ট `bismillah-pharmacy` (Singapore); সব কাজ টোকেন-চেক করা RPC ফাংশন দিয়ে
+
+সাইটে কোনো ওষুধের ডোজ বা চিকিৎসা পরামর্শ দেখানো হয় না।
